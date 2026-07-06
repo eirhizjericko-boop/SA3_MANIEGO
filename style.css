@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    padding: 30px;
+    background: transparent;
+    font-family: Verdana, Geneva, sans-serif;
+}
+
+.background-image {
+    position: fixed;
+    inset: 0;
+    background: url("cloud.avif") center center no-repeat;
+    background-size: cover;
+    opacity: 0.55;
+    z-index: -1;
+}
+
+header {
+    width: 500px;
+    margin: 0 auto 25px;
+    background: rgba(25, 118, 210, 0.9);
+    padding: 18px;
+    border-radius: 15px 15px 0 0;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    color: white;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+main {
+    width: 500px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 0 0 15px 15px;
+    border-top: 4px solid #64b5f6;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #1565c0;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin: 15px 0 6px;
+    color: #1565c0;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #bbdefb;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+    background: rgba(255,255,255,0.9);
+    transition: 0.25s;
+}
+
+input:not([type="checkbox"]):focus {
+    border-color: #1e88e5;
+    background: white;
+    outline: none;
+    box-shadow: 0 0 8px rgba(30,136,229,.3);
+}
+
+input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #1e88e5;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+input[type="submit"]:hover {
+    background: #1565c0;
+    transform: translateY(-2px);
+}
+
+.result-box {
+    margin: 20px 0;
+    padding: 18px;
+    background: rgba(227,242,253,.9);
+    border: 2px solid #64b5f6;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result-box p {
+    margin: 10px 0;
+    color: #333;
+    font-size: 16px;
+}
+
+.error {
+    color: #d32f2f;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
